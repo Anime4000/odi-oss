@@ -5,6 +5,10 @@ listed here.
 
 ## Unreleased
 
+**Automated dependency bump.**
+- linux 6.18.65 -> 6.18.67
+
+
 - Tests: omcid is fuzzed on the build host. `src/omci/fuzz` builds the
   daemon from the shipped sources against a model of the kernel (files,
   message queues, the netlink transport, a clock and signals, none of it

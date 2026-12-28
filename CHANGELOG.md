@@ -5,6 +5,12 @@ listed here.
 
 ## Unreleased
 
+**Automated dependency bump.**
+- linux 6.18.65 -> 6.18.71
+- dropbear 2026.94 -> 2026.95
+- iproute2 7.3.0 -> 7.4.0
+
+
 - Tests: omcid is fuzzed on the build host. `src/omci/fuzz` builds the
   daemon from the shipped sources against a model of the kernel (files,
   message queues, the netlink transport, a clock and signals, none of it
